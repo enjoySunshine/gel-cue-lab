@@ -18,6 +18,6 @@ export default function(a, b) {
 
   return function(t) {
     for (k in i) c[k] = i[k](t);
-    return c;
+    return Object.assign({}, c);
   };
 }
